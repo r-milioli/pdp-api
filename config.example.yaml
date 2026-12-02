@@ -1,0 +1,31 @@
+idle_close_minutes: 10
+nav_timeout_ms: 45000
+total_timeout_ms: 60000
+queue_wait_ms: 30000
+max_concurrent_profiles: 2
+max_html_bytes: 5000000
+screenshot_quality: 60
+allowed_hosts:
+  - "127.0.0.1"
+  - "localhost"
+  - "::1"
+log_max_bytes: 10485760
+log_backups: 5
+log_dir: logs
+# Padrões genéricos; refine com capturas reais do marketplace
+captcha:
+  url_patterns:
+    - "(?i)captcha"
+    - "(?i)challenge"
+    - "(?i)/account/login"
+  title_patterns:
+    - "(?i)captcha"
+    - "(?i)verifica"
+    - "(?i)robot"
+    - "(?i)are you a human"
+  selectors:
+    - "iframe[src*='recaptcha']"
+    - "iframe[src*='hcaptcha']"
+    - ".g-recaptcha"
+    - "#captcha"
+    - "[data-testid='challenge']"
